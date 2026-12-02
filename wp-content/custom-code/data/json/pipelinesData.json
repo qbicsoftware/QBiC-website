@@ -1,0 +1,80 @@
+{
+  "categories": {
+    "role": {
+      "developed": "Developed by QBiC",
+      "co-developed": "Co-developed by QBiC",
+      "contributed": "QBiC contribution"
+    },
+    "service": {
+      "in-service": "In service",
+      "partly": "Partly in service",
+      "not-yet": "Not yet in service"
+    }
+  },
+  "domains": {
+    "genomics": { "name": "Genomics", "icon": "genetics" },
+    "microbiome": { "name": "Microbiome", "icon": "microbiology" },
+    "immunology": { "name": "Immunology", "icon": "immunology" },
+    "transcriptomics": { "name": "Transcriptomics", "icon": "bar_chart" },
+    "imaging": { "name": "Imaging", "icon": "biotech" },
+    "sustainability": { "name": "Sustainability", "icon": "eco" }
+  },
+  "workflows": [
+    {
+      "name": "nf-core/ampliseq",
+      "domain": "microbiome",
+      "description": "Amplicon sequencing analysis workflow using DADA2 and QIIME2.",
+      "role": "developed",
+      "service": "in-service",
+      "url": "https://nf-co.re/ampliseq",
+      "repo": "https://github.com/nf-core/ampliseq"
+    },
+    {
+      "name": "nf-core/sarek",
+      "domain": "genomics",
+      "description": "Analysis pipeline to detect germline or somatic variants (pre-processing, variant calling and annotation) from WGS / targeted sequencing.",
+      "role": "co-developed",
+      "service": "in-service",
+      "url": "https://nf-co.re/sarek",
+      "repo": "https://github.com/nf-core/sarek"
+    },
+    {
+      "name": "nf-core/epitopeprediction",
+      "domain": "immunology",
+      "description": "A bioinformatics best-practice analysis pipeline for epitope prediction and annotation.",
+      "role": "developed",
+      "service": "in-service",
+      "url": "https://nf-co.re/epitopeprediction",
+      "repo": "https://github.com/nf-core/epitopeprediction"
+    },
+    {
+      "name": "nf-core/differentialabundance",
+      "domain": "transcriptomics",
+      "description": "Differential abundance analysis for feature/observation matrices from platforms such as RNA-seq.",
+      "role": "contributed",
+      "roleNote": "Previously developed by QBiC",
+      "service": "partly",
+      "url": "https://nf-co.re/differentialabundance",
+      "repo": "https://github.com/nf-core/differentialabundance"
+    },
+    {
+      "name": "nf-core/lsmquant",
+      "domain": "imaging",
+      "description": "A pipeline for processing and analysis of light-sheet microscopy images.",
+      "role": "developed",
+      "service": "not-yet",
+      "url": "https://nf-co.re/lsmquant",
+      "repo": "https://github.com/nf-core/lsmquant"
+    }
+  ],
+  "plugins": [
+    {
+      "name": "nf-co2footprint",
+      "domain": "sustainability",
+      "description": "A Nextflow plugin to estimate the CO₂ footprint of pipeline runs. Works with any Nextflow workflow.",
+      "role": "developed",
+      "url": "https://nextflow-io.github.io/nf-co2footprint/",
+      "repo": "https://github.com/nextflow-io/nf-co2footprint"
+    }
+  ]
+}
